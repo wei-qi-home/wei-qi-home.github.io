@@ -221,6 +221,7 @@ MGCR 271: Business Statistics (Undergraduate Core Course)
 Graduated Students
 ---
 Tsinghua PhD students:
+* Genshen Fu (Dissertation Committee, 2026, Post-doctoral Fellow, the University of Hong Kong)
 * Yan Cheng (Dissertation Committee, 2024, Assistant Professor, Shanghai University of Finance and Economics)
 * Dazhou Lei (Dissertation Committee, 2024, Associate Professor, School of Economics and Management, Beijing Jiaotong University)
 * Chuanju Liu (Dissertation Committee, 2023, Tsinghua University)
@@ -228,6 +229,7 @@ Tsinghua PhD students:
 * Yiqi Sun (Dissertation Committee, 2023, Post-doctoral Fellow, the University of Hong Kong)
 
 Tsinghua undergraduate students:
+* Hanyu Cheng (2026) -> PhD at the Georgia Tech ISyE
 * Feier Yan (2025) -> PhD at the University of Hong Kong
 * Weining Rao (2025) -> PhD at the Chinese Academy of Sciences
 * Yichen Li (2024) -> PhD at the University of Michigan, Ann Arbor
@@ -244,8 +246,9 @@ McGill undergraduate students:
 * Yingchen Liu (2020) -> Master in Data Science at Harvard
 
 ### Postdoctoral Fellows
-* Mengyi Sha (2025)，assistant professor at the School of Economics and Management, Beijing University of Posts and Telecommunications
-* [Aiqi Zhang](https://sites.google.com/view/aqzhang) (Co-Supervisor, 2023), assistant professor at the Lazaridis School of Business & Economics, Wilfrid Laurier University
+* Zhiyuan Wang (2026) -> assistant professor at the School of Economics and Management, Beijing Jiaotong University
+* Mengyi Sha (2025) -> assistant professor at the School of Economics and Management, Beijing University of Posts and Telecommunications
+* [Aiqi Zhang](https://sites.google.com/view/aqzhang) (Co-Supervisor, 2023) -> assistant professor at the Lazaridis School of Business & Economics, Wilfrid Laurier University
 
 In the News
 ---
