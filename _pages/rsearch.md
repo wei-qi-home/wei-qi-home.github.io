@@ -229,6 +229,10 @@ Operations Management / Operations Research
         [Local Polynomial Newsvendor: Bridging Classical and Deep Neural Policies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684886).     
         With Wei Zhao and Hansheng Jiang.
 
+      **Charity Retail Operations:**    
+        [Charity Retail Operations: Shelf Age, Labor, and the Kindness Paradox](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7790318).     
+        With Haoran Guo, Dazhou Lei and Shujie Jiang.
+   
    ## Specialty: Energy, Transportation and Supply Chains  
     
 16. [Manifold Optimized GAN Based EV Charging Session Data Generation](https://www.sciencedirect.com/science/article/abs/pii/S0306261926006306).    
