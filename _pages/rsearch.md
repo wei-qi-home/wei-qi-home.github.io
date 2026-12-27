@@ -311,6 +311,10 @@ Operations Management / Operations Research
  
    ## Conference Papers & Technical Reports
 
+1. Lingjie Zhao, Hansheng Jiang, Wei Qi, "[Reflected Fenchel–Young Conformal Calibration for Decision-Aware Contextual Robust Optimization](https://arxiv.org/abs/2612.30058)," _ICLR_ 2027.
+
+1. Lingjie Zhao, Hansheng Jiang, Wei Qi, "[Beyond Prediction Residuals: Conformal Regret Calibration for Robust Contextual Linear Optimization](https://arxiv.org/abs/2611.11973)," _AAAI_ 2027. Accepted for oral presentation (<5% acceptance rate).
+
 33. Beidan Liu, Zhengqiu Zhu, Chen Gao, Tianle Pu, Yong Zhao, Wei Qi, Quanjun Yin, "Learn to Relax with Large Language Models: Solving Constraint Optimization Problems via Bidirectional Coevolution," _ACL_ 2026.
 
 1. Dairui Wang, Junyu Cao, Yan Zhang, Wei Qi, "Cascading bandits: optimizing recommendation frequency in delayed feedback environments," ​_Advances in Neural Information Processing Systems (Neurips)_ 2023.
